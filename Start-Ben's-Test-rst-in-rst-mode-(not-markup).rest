@@ -36,7 +36,8 @@ The Lorenz (1963) [1]_ model is specified by a set of three ordinary differentia
 
 ------------
 
-.. _`Working link`: https://github.com/kdraeder/DART/wiki/Start-Ben%27s-Test-rst-in-rst-mode-%28not-markup%29#working-link
+.. _`Working link`:
+`Working link <https://github.com/kdraeder/DART/wiki/Start-Ben%27s-Test-rst-in-rst-mode-%28not-markup%29#working-link>`_
 
 This *link target* works. It works because there is a new line separating the link target and the text. It is often the case when using reStructuredText that proper syntax includes a new line to delineate the parts of a particular structure.
 
