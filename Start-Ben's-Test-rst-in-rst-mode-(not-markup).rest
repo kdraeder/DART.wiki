@@ -1,0 +1,44 @@
+Table of Contents
+=================
+#. `Major Title`_
+
+   #. `Minor Title`_
+   
+      #. `Micro Title`_
+         
+#. `Link Examples`_
+
+   #. `Full Citations in Footnotes`_
+
+Major Title
+===========
+
+Minor Title
+-----------
+
+Micro Title
+~~~~~~~~~~~
+
+Link Examples
+=============
+
+- `Working link`_ will take us to the paragraph that begins with, "This link target works."
+- `Broken link`_ won't take us to the paragraph that begins with, "This link target is broken."
+
+Headers are also link targets by default. See, for example, how this makes a link to the `useful syntax`_ section even though the header is capitalized and this link is not.
+
+Links to external websites, such as the `Community Earth System Model <http://www2.cesm.ucar.edu/models>`__, are easily accomodated using < > to contain the link and double underscores at the end of the link syntax. Who wants this `meeting to be over <https://mthollywoodartschool.files.wordpress.com/2013/03/witch-hourglass.png>`__?
+
+Full Citations in Footnotes
+---------------------------
+
+The Lorenz (1963) [1]_ model is specified by a set of three ordinary differential equations. The Lorenz (1996) [2]_ model is more complex. The transition line below separates this paragraph from the two paragraphs below.
+
+------------
+
+.. _`Working link`:
+
+This *link target* works. It works because there is a new line separating the link target and the text. It is often the case when using reStructuredText that proper syntax includes a new line to delineate the parts of a particular structure.
+
+.. _`Broken link`:
+This *link target* is broken. It is broken because there isn't a new line separating the link target and the text. View this paragraph by clicking the pencil icon to compare the whitespace in between the "Broken link" target above this paragraph and the whitespace between the "Working link" target above the preceding paragraph.
